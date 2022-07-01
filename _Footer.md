@@ -1,0 +1,1 @@
+[Remote In Tech](https://remoteintech.company) is a website aimed at listing companies that hire remotely. That site is open source, built from [this repository](https://github.com/remoteintech/remote-jobs), maintained by [@dougaitken](https://github.com/dougaitken), with contributions from [over 600 individuals](https://github.com/remoteintech/remote-jobs/graphs/contributors)
